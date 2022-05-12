@@ -1,0 +1,1 @@
+Este repositorio es para poder correr diversos pipelines y analisis de calidad a adn.
